@@ -23,7 +23,7 @@ defaults:
   - scope:
       path: ""
     values:
-      image: https://benchmarkusa.org/og-tax-calculator.png
+      image: /assets/images/og-compare-taxes.png
 
 # Site-level fallback for jekyll-seo-tag (defaults block alone is not sufficient)
-image: https://benchmarkusa.org/og-tax-calculator.png
+image: /assets/images/og-compare-taxes.png
