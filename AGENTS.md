@@ -83,7 +83,7 @@ Use direct draft edits immediately only for mechanical fixes such as front matte
 |-----------|---------------|
 | Meta tags / OpenGraph / Twitter Cards | `jekyll-seo-tag` (bundled with Minima) |
 | Schema.org JSON-LD | Auto-generated `BlogPosting` per post + custom blocks in `custom-head.html` |
-| Default OG image | `/assets/images/og-default.png` (set in `_config.yml`) |
+| Default OG image | `/assets/images/og-compare-taxes.png` (drawn in the app repo; set in `_config.yml`) |
 | RSS/Atom feed | `jekyll-feed` plugin → `/feed.xml` |
 | Sitemap | `jekyll-sitemap` plugin → `/sitemap.xml` |
 | robots.txt | Manual, allows all bots, references sitemap and `llms.txt` |

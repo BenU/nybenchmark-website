@@ -1,6 +1,6 @@
 # New York Benchmarking Project — Website
 
-**Civic reform through benchmarking.**
+**See what state and local taxes cost, place by place.**
 
 This repository contains the public-facing website and blog for the
 New York Benchmarking Project, an effort to benchmark

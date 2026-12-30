@@ -1,6 +1,6 @@
 # BenchmarkUSA - LLM Context
 
-> Civic reform through benchmarking.
+> See what state and local taxes cost, place by place.
 
 ## About This Site
 

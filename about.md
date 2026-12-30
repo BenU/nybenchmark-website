@@ -5,6 +5,8 @@ permalink: /about/
 description: "About BenchmarkUSA: a civic-tech initiative making local government financial data comparable and accessible, starting in New York State and expanding nationwide. Created by Benjamin Unger."
 ---
 
+**Civic reform through benchmarking.**
+
 **BenchmarkUSA** makes local government financial data comparable and accessible — so that residents, journalists, researchers, and policymakers can see how their governments raise and spend public money, identify best practices, understand outliers, and drive better public performance.
 
 The project began in New York State, benchmarking the state's 62 cities, and has since expanded to cover towns, villages, counties, and school districts across the state. The data application now lives at **[benchmarkusa.org](https://benchmarkusa.org)** to reflect the project's growing national scope.
