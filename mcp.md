@@ -22,18 +22,18 @@ BenchmarkUSA exposes its local government finance dataset through the [Model Con
 
 ## What you can query
 
-Coverage as of November 2026:
+What is loaded, and since when. The newest year of each source is on the [methodology page](https://benchmarkusa.org/methodology).
 
-| State | Local governments with financial data | Years |
+| State | Local governments with financial data | Since |
 |-------|----------------------------------------|-------|
-| New York | 62 cities (including NYC), 57 counties, 933 towns, 561 villages, 689 school districts | 1995-2025 for cities; 1995-2024 for counties; 1997-2025 for towns and villages; 2015-2024 for school districts; NYC FY 2016-2025 |
-| California | 482 cities, 57 counties | 2003-2024 |
-| Florida | 267 cities, 123 towns, 20 villages, 66 counties | 2013-2025 for cities and towns; 2013-2024 for villages and counties |
-| North Carolina | 77 cities, 453 towns, 20 villages, 100 counties | 2012-2025 |
+| New York | 62 cities (including NYC), 57 counties, 933 towns, 561 villages, 689 school districts | 1995 for cities and counties; 1997 for towns and villages; 2015 for school districts; fiscal year 2016 for New York City |
+| California | 482 cities, 57 counties | 2003 |
+| Florida | 267 cities, 123 towns, 20 villages, 66 counties | 2013 |
+| North Carolina | 77 cities, 453 towns, 20 villages, 100 counties | 2012 |
 
 - **Revenue, expenditures and balance sheets** in each state's own account categories
-- **Census demographics** for places in every state (population, income, poverty, housing, education; 2010-2023)
-- **Fiscal stress scores** for New York (OSC FSMS, 2012-2025)
+- **Census demographics** for places in every state (population, income, poverty, housing, education; since 2010)
+- **Fiscal stress scores** for New York (OSC FSMS, since 2012)
 - **Computed metrics** available without manual calculation: Per-Capita Spending and Per-Capita Revenue in all four states; Debt Service % and State Aid Dependency % in New York and California; Fund Balance % in New York
 - **Rankings** — rank any entity type by any metric, within one state or across states, including cross-type rankings (e.g. all cities, towns, and villages together), top/bottom N
 
@@ -103,13 +103,13 @@ All data comes from official government sources:
 
 | Source | Coverage | Link |
 |--------|----------|------|
-| NYS Office of the State Comptroller | New York cities except NYC, counties, towns, villages and school districts (1995-2025) | [osc.ny.gov](https://www.osc.ny.gov/local-government/data) |
-| NYC Comptroller ACFR | NYC (FY 2016-2025) | [comptroller.nyc.gov](https://comptroller.nyc.gov/reports/annual-comprehensive-financial-reports/) |
-| OSC Fiscal Stress Monitoring System | New York stress scores (2012-2025) | [osc.ny.gov](https://www.osc.ny.gov/local-government/fiscal-monitoring) |
-| California State Controller's Office | California cities and counties (2003-2024) | [bythenumbers.sco.ca.gov](https://bythenumbers.sco.ca.gov/) |
-| Florida Department of Financial Services (LOGERx) | Florida cities, towns, villages and counties (2013-2025) | [logerx.myfloridacfo.gov](https://logerx.myfloridacfo.gov/LogerX/PublicReportsMenu) |
-| North Carolina Department of State Treasurer, Local Government Commission (Annual Financial Information Report) | North Carolina cities, towns, villages and counties (2012-2025) | [nctreasurer.gov](https://www.nctreasurer.gov/divisions/state-and-local-government-finance/lgc/data-and-reports) |
-| U.S. Census Bureau ACS | Population and demographics for places in every state (2010-2023) | [census.gov](https://www.census.gov/programs-surveys/acs) |
+| NYS Office of the State Comptroller | New York cities except NYC, counties, towns, villages and school districts (since 1995) | [osc.ny.gov](https://www.osc.ny.gov/local-government/data) |
+| NYC Comptroller ACFR | NYC (since fiscal year 2016) | [comptroller.nyc.gov](https://comptroller.nyc.gov/reports/annual-comprehensive-financial-reports/) |
+| OSC Fiscal Stress Monitoring System | New York stress scores (since 2012) | [osc.ny.gov](https://www.osc.ny.gov/local-government/fiscal-monitoring) |
+| California State Controller's Office | California cities and counties (since 2003) | [bythenumbers.sco.ca.gov](https://bythenumbers.sco.ca.gov/) |
+| Florida Department of Financial Services (LOGERx) | Florida cities, towns, villages and counties (since 2013) | [logerx.myfloridacfo.gov](https://logerx.myfloridacfo.gov/LogerX/PublicReportsMenu) |
+| North Carolina Department of State Treasurer, Local Government Commission (Annual Financial Information Report) | North Carolina cities, towns, villages and counties (since 2012) | [nctreasurer.gov](https://www.nctreasurer.gov/divisions/state-and-local-government-finance/lgc/data-and-reports) |
+| U.S. Census Bureau ACS | Population and demographics for places in every state (since 2010) | [census.gov](https://www.census.gov/programs-surveys/acs) |
 
 For detailed methodology, see the [Methodology page](https://benchmarkusa.org/methodology) on the app.
 

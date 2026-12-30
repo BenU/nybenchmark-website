@@ -24,19 +24,11 @@ Having lived in Ohio, Massachusetts, Honduras, Missouri, Pennsylvania, New York 
 ## What you will find here
 
 - Blog posts explaining the motivation, methods, and findings
-- A [methodology page]({{ "/methods/" | relative_url }}) documenting data sources and principles
-- A [roadmap]({{ "/roadmap/" | relative_url }}) of what's built and what's coming next
+- Links to the [methodology page](https://benchmarkusa.org/methodology), which documents the sources, the calculations and the corrections, and to the [coverage page](https://benchmarkusa.org/coverage-roadmap), which says what is included and what is missing
 
 ## The data application
 
-The application at **[benchmarkusa.org](https://benchmarkusa.org)** currently serves 15.3 million+ observations covering 62 cities, 57 counties, 933 towns, 558 villages, and 689 school districts, with ranked dashboards, trend charts, fiscal stress analysis, and derived fiscal health metrics (Fund Balance %, Debt Service %, Per-Capita Spending).
-
-## What is coming next
-
-- **National expansion** — Extending coverage beyond New York State using Census Bureau and state comptroller data from across the country
-- **Side-by-side comparisons** — Compare two or more governments on any metric across years
-- **Metric leaderboards** — Rank governments on specific spending categories (police, fire, debt service, and more)
-- **Demographic context** — Overlay poverty rates, crime rates, and other variables to make spending comparisons more meaningful
+The application at **[benchmarkusa.org](https://benchmarkusa.org)** compares state and local income, sales and property taxes between places, maps them by county, and shows the finances of local governments in New York, California, Florida and North Carolina, with Census figures for places in every state.
 
 ## Get in touch
 

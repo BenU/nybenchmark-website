@@ -8,6 +8,8 @@ categories: [features, methodology]
 tags: [tax-stack-calculator, local-government, fiscal-stress, fsms, pricing, incentives, transparency]
 author: Ben Unger
 ---
+*Written at the April 2026 beta. The [calculator](https://benchmarkusa.org/tax-calculator) now covers far more than this post describes: the [Coverage page](https://benchmarkusa.org/coverage-roadmap) lists what is in it.*
+
 > Price is what you pay.  
 > Value is what you get.
 >> **Warren Buffett**  *2008 Letter to Berkshire Hathaway Shareholders*

@@ -41,7 +41,7 @@ The FSMS data shows the trajectory clearly: 87 in 2012, 64 in 2017, 26 in 2019, 
 
 **Population:** ~754,000 (home to Rochester). **Peak stress:** 82 (2012–2015). **Current:** 15.8 (2024).
 
-Monroe County carried "Significant Fiscal Stress" for eight consecutive years (2012–2017). A [2018 state audit](https://www.osc.state.ny.us/local-government/audits/county/2018/12/07/monroe-county-financial-condition-2018m-179) revealed the county was on the brink of insolvency, resorting to short-term borrowing to cover cash deficits, with fund balance at just 0.1% of total spending.
+Monroe County carried "Significant Fiscal Stress" for six consecutive years (2012–2017). A [2018 state audit](https://www.osc.state.ny.us/local-government/audits/county/2018/12/07/monroe-county-financial-condition-2018m-179) revealed the county was on the brink of insolvency, resorting to short-term borrowing to cover cash deficits, with fund balance at just 0.1% of total spending.
 
 The turnaround under County Executive Adam Bello has been methodical: conservative budgeting, growing reserves, and a property tax rate now at its [lowest since 1947](https://www.monroecounty.gov/news-2023-06-28-credit). The county has received [seven credit rating increases since 2021](https://www.monroecounty.gov/news-2024-11-18-rating) and is now [rated AA by all three major agencies](https://www.monroecounty.gov/news-2024-11-18-rating) — the first time since 2001.
 
@@ -53,7 +53,7 @@ Environmental stress has remained low throughout (under 17), suggesting the coun
 
 **Population:** ~48,000. **Peak stress:** 77.1 (2017). **Current:** 0.0 (2024).
 
-Niagara Falls was designated "Significant Fiscal Stress" for five consecutive years (2017–2020), driven partly by a [dispute between New York State and the Seneca Nation over casino revenue sharing](https://www.casino.org/news/cuomo-comes-to-aid-of-city-squeezed-by-seneca-payment-drought/). The city relied heavily on gaming revenue — [$140 million since 2013](https://www.yogonet.com/international/news/2022/11/24/65161-city-of-niagara-falls-has-earned--140m-in-revenue-for-hosting-two-casinos-since-2013) — and was exposed when payments stopped.
+Niagara Falls was designated "Significant Fiscal Stress" for four consecutive years (2017–2020), driven partly by a [dispute between New York State and the Seneca Nation over casino revenue sharing](https://www.casino.org/news/cuomo-comes-to-aid-of-city-squeezed-by-seneca-payment-drought/). The city relied heavily on gaming revenue — [$140 million since 2013](https://www.yogonet.com/international/news/2022/11/24/65161-city-of-niagara-falls-has-earned--140m-in-revenue-for-hosting-two-casinos-since-2013) — and was exposed when payments stopped.
 
 The recovery involved improved budgeting practices and reduced reliance on casino revenue. Fund balance grew from $1.1 million in 2021 to $21.3 million by 2024 — [four consecutive years of operating surpluses](https://www.wnypapers.com/news/article/current/2025/09/09/164023/sp-global-raises-city-of-niagara-falls-bond-rating). S&P [raised the city's bond rating from BBB+ to A-](https://www.wgrz.com/article/news/local/niagara-falls-bond-rating-rises-positive-financial-outlook/71-48bc602e-5958-42ff-b18f-3f7c4df257a8) with a "positive" outlook.
 

@@ -1,5 +1,5 @@
 title: BenchmarkUSA
-description: BenchmarkUSA blog and documentation for local government finance, methodology, and project updates.
+description: The BenchmarkUSA blog, on state and local taxes and how local governments raise and spend public money.
 theme: minima
 
 exclude:
@@ -7,10 +7,8 @@ exclude:
 
 
 header_pages:
-  - methods.md
   - topics.md
   - mcp.md
-  - roadmap.md
   - about.md
 
 plugins:
