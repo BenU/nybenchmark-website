@@ -17,7 +17,7 @@ This site is the project blog containing methodology documentation, background e
 ## Key Pages
 
 - Home: https://benchmarkusa.org/blog/
-- Methods: https://benchmarkusa.org/blog/methods/
+- Methodology: https://benchmarkusa.org/methodology
 - About: https://benchmarkusa.org/blog/about/
 - Data: https://benchmarkusa.org/blog/data/
 - LLM Context: https://benchmarkusa.org/blog/for-llms/
