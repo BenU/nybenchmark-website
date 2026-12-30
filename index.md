@@ -4,7 +4,7 @@ title: BenchmarkUSA Blog
 description: "What state and local taxes cost, place by place: a free calculator, county tax maps, and how local governments across the United States raise and spend public money."
 ---
 
-**Civic reform through benchmarking.**
+**See what state and local taxes cost, place by place.**
 
 What would you pay in state and local taxes somewhere else? BenchmarkUSA works it out from official sources. The [tax calculator](https://benchmarkusa.org/tax-calculator) sets places side by side: state and local income tax, sales tax, and property tax, for your own pay and household. The [tax maps](https://benchmarkusa.org/tax-maps) show what example households pay in every county. For New York, California, Florida and North Carolina, the site also shows how local governments raise and spend public money.
 
